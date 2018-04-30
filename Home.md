@@ -20,3 +20,7 @@ Editar el ID de la planilla en el archivo `get_members.py` y guardar:
 En el root del proyecto de django, ejecutar el command:
 
 `python manage.py import_members ../scripts/ac_members.csv`
+
+Si usa docker, el comando cambia al siguiente (parado en el root del repo, no del proyecto):
+
+`docker-compose run --rm web python3 website/manage.py import_members scripts/ac_members.csv`
