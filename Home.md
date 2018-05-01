@@ -23,7 +23,7 @@ En el root del proyecto de django, ejecutar el command:
 
 Si usa docker, el comando cambia al siguiente (parado en el root del repo, no del proyecto):
 
-`docker-compose run --rm web python3 website/manage.py import_members scripts/ac_members.csv`
+`docker-compose run --rm web python3 manage.py import_members ../scripts/ac_members.csv`
 
 
 ### Importar miembros en proceso de alta de la planilla de miembros de Google Drive
@@ -36,4 +36,4 @@ De modo similar a lo anterior, ejecutar:
 
 `cd ..`
 
-`docker-compose run --rm web python3 website/manage.py import_people scripts/ac_people.csv`
+`docker-compose run --rm web python3 manage.py import_people ../scripts/ac_people.csv`
